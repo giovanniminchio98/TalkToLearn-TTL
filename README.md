@@ -5,8 +5,8 @@ Learn a language with cards and your voice. No typing, no account, no API keys.
 | From | To | Levels |
 | --- | --- | --- |
 | English | Finnish, French, Russian | A1 to B2 |
-| Italian | English (for adults: work, money, health, housing) | A1 to B2 |
-| Italian | Finnish | A1 (basic) |
+| Italian | English (for adults: everyday life and friends first, then work, money, housing) | A1 to B2 |
+| Italian | Finnish | A1 (basic: everyday situations, chatting with friends) |
 
 - **Cards**: tap to see the translation, hear it, say it. Known cards return after 1, 3, 7, 16, then 35 days.
 - **Speak**: say a sentence, see what was heard and a score out of 100. Skip a hard one to get an easier one.

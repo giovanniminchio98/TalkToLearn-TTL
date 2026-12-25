@@ -126,6 +126,231 @@ beautiful | kaunis | beau | красивый | bello
 expensive | kallis | cher | дорогой | caro
 cheap | halpa | bon marché | дешёвый | economico
 easy | helppo | facile | лёгкий | facile
+# Chatting with friends | Chiacchierare con gli amici
+What's up? | Mitä sinulle kuuluu? | Quoi de neuf ? | Что нового? | Che si dice?
+I'm fine | Minulla menee hyvin | Je vais bien | У меня всё хорошо | Sto bene
+And you? | Entä sinä? | Et toi ? | А ты? | E tu?
+great! | mahtavaa! | super ! | отлично! | fantastico!
+of course | totta kai | bien sûr | конечно | certo
+maybe | ehkä | peut-être | может быть | forse
+no problem | ei haittaa | pas de problème | нет проблем | nessun problema
+really? | oikeasti? | vraiment ? | правда? | davvero?
+let's go! | mennään! | on y va ! | пойдём! | andiamo!
+wait a moment | odota hetki | attends un moment | подожди минутку | aspetta un attimo
+cheers! | kippis! | santé ! | за здоровье! | cin cin!
+see you soon | nähdään pian | à bientôt | до скорого | a presto
+# Useful phrases | Frasi utili
+nice to meet you | hauska tavata | enchanté / enchantée | приятно познакомиться | piacere di conoscerti
+good night | hyvää yötä | bonne nuit | спокойной ночи | buonanotte
+I know | Minä tiedän | Je sais | Я знаю | Lo so
+I don't know | En tiedä | Je ne sais pas | Я не знаю | Non lo so
+What does it mean? | Mitä se tarkoittaa? | Qu'est-ce que ça veut dire ? | Что это значит? | Che cosa significa?
+once more | vielä kerran | encore une fois | ещё раз | ancora una volta
+help! | apua! | au secours ! | помогите! | aiuto!
+congratulations! | onneksi olkoon! | félicitations ! | поздравляю! | congratulazioni!
+enjoy your meal | hyvää ruokahalua | bon appétit | приятного аппетита | buon appetito
+have a good trip | hyvää matkaa | bon voyage | счастливого пути | buon viaggio
+it doesn't matter | ei se mitään | ce n'est pas grave | ничего страшного | non importa
+I'm sorry | Olen pahoillani | Je suis désolé / Je suis désolée | Мне жаль | Mi dispiace
+# I, you, we | Io, tu, noi
+I | minä | je | я | io
+you (one friend) | sinä | tu | ты | tu
+he / she | hän | il / elle | он / она | lui / lei
+we | me | nous | мы | noi
+you (several people) | te | vous | вы | voi
+they | he | ils / elles | они | loro
+my | minun | mon / ma | мой / моя | mio
+your | sinun | ton / ta | твой / твоя | tuo
+his / her | hänen | son / sa | его / её | suo
+our | meidän | notre | наш | nostro
+this | tämä | ceci | этот | questo
+everybody | kaikki | tout le monde | все | tutti
+# Question words | Parole per chiedere
+who | kuka | qui | кто | chi
+what | mikä / mitä | quoi | что | che cosa
+where | missä | où | где | dove
+when | milloin | quand | когда | quando
+why | miksi | pourquoi | почему | perché
+because | koska | parce que | потому что | perché (nella risposta)
+how | miten / kuinka | comment | как | come
+how much | paljonko | combien | сколько | quanto
+which one | kumpi | lequel / laquelle | который | quale
+from where | mistä | d'où | откуда | da dove
+with whom | kenen kanssa | avec qui | с кем | con chi
+what time | mihin aikaan | à quelle heure | во сколько | a che ora
+# More numbers | Altri numeri
+zero | nolla | zéro | ноль | zero
+eleven | yksitoista | onze | одиннадцать | undici
+twelve | kaksitoista | douze | двенадцать | dodici
+thirteen | kolmetoista | treize | тринадцать | tredici
+fifteen | viisitoista | quinze | пятнадцать | quindici
+eighteen | kahdeksantoista | dix-huit | восемнадцать | diciotto
+thirty | kolmekymmentä | trente | тридцать | trenta
+forty | neljäkymmentä | quarante | сорок | quaranta
+fifty | viisikymmentä | cinquante | пятьдесят | cinquanta
+a thousand | tuhat | mille | тысяча | mille
+first | ensimmäinen | premier | первый | primo
+half | puoli | la moitié | половина | metà
+# Months | Mesi
+January | tammikuu | janvier | январь | gennaio
+February | helmikuu | février | февраль | febbraio
+March | maaliskuu | mars | март | marzo
+April | huhtikuu | avril | апрель | aprile
+May | toukokuu | mai | май | maggio
+June | kesäkuu | juin | июнь | giugno
+July | heinäkuu | juillet | июль | luglio
+August | elokuu | août | август | agosto
+September | syyskuu | septembre | сентябрь | settembre
+October | lokakuu | octobre | октябрь | ottobre
+November | marraskuu | novembre | ноябрь | novembre
+December | joulukuu | décembre | декабрь | dicembre
+# More about time | Ancora sul tempo
+Tuesday | tiistai | mardi | вторник | martedì
+Thursday | torstai | jeudi | четверг | giovedì
+morning | aamu | le matin | утро | la mattina
+evening | ilta | le soir | вечер | la sera
+night | yö | la nuit | ночь | la notte
+afternoon | iltapäivä | l'après-midi (m) | после обеда | il pomeriggio
+hour | tunti | l'heure (f) | час | l'ora
+minute | minuutti | la minute | минута | il minuto
+month | kuukausi | le mois | месяц | il mese
+weekend | viikonloppu | le week-end | выходные | il fine settimana
+early | aikaisin | tôt | рано | presto
+late (in the day) | myöhään | tard | поздно | tardi
+# Colours | Colori
+colour | väri | la couleur | цвет | il colore
+red | punainen | rouge | красный | rosso
+blue | sininen | bleu | синий | blu
+green | vihreä | vert | зелёный | verde
+yellow | keltainen | jaune | жёлтый | giallo
+white | valkoinen | blanc | белый | bianco
+black | musta | noir | чёрный | nero
+brown | ruskea | marron | коричневый | marrone
+grey | harmaa | gris | серый | grigio
+orange (colour) | oranssi | orange | оранжевый | arancione
+pink | vaaleanpunainen | rose | розовый | rosa
+light | vaalea | clair | светлый | chiaro
+# Fruit, vegetables and more | Frutta, verdura e altro
+fruit | hedelmä | le fruit | фрукт | la frutta
+banana | banaani | la banane | банан | la banana
+orange (fruit) | appelsiini | l'orange (f) | апельсин | l'arancia
+strawberry | mansikka | la fraise | клубника | la fragola
+potato | peruna | la pomme de terre | картошка | la patata
+tomato | tomaatti | la tomate | помидор | il pomodoro
+onion | sipuli | l'oignon (m) | лук | la cipolla
+carrot | porkkana | la carotte | морковь | la carota
+rice | riisi | le riz | рис | il riso
+chicken | kana | le poulet | курица | il pollo
+butter | voi | le beurre | масло | il burro
+sugar | sokeri | le sucre | сахар | lo zucchero
+# At the table | A tavola
+breakfast | aamiainen | le petit-déjeuner | завтрак | la colazione
+lunch | lounas | le déjeuner | обед | il pranzo
+dinner | illallinen | le dîner | ужин | la cena
+glass | lasi | le verre | стакан | il bicchiere
+cup | kuppi | la tasse | чашка | la tazza
+plate | lautanen | l'assiette (f) | тарелка | il piatto
+knife | veitsi | le couteau | нож | il coltello
+fork | haarukka | la fourchette | вилка | la forchetta
+spoon | lusikka | la cuillère | ложка | il cucchiaio
+salt | suola | le sel | соль | il sale
+beer | olut | la bière | пиво | la birra
+wine | viini | le vin | вино | il vino
+# Body and clothes | Corpo e vestiti
+eye | silmä | l'œil (m) | глаз | l'occhio
+ear | korva | l'oreille (f) | ухо | l'orecchio
+mouth | suu | la bouche | рот | la bocca
+nose | nenä | le nez | нос | il naso
+hair | hiukset | les cheveux (m) | волосы | i capelli
+leg | jalka | la jambe | нога | la gamba
+heart | sydän | le cœur | сердце | il cuore
+clothes | vaatteet | les vêtements (m) | одежда | i vestiti
+dress | mekko | la robe | платье | il vestito da donna
+hat | hattu | le chapeau | шляпа | il cappello
+socks | sukat | les chaussettes (f) | носки | i calzini
+bag | laukku | le sac | сумка | la borsa
+# Animals and nature | Animali e natura
+dog | koira | le chien | собака | il cane
+cat | kissa | le chat | кошка | il gatto
+bird | lintu | l'oiseau (m) | птица | l'uccello
+horse | hevonen | le cheval | лошадь | il cavallo
+cow | lehmä | la vache | корова | la mucca
+bear | karhu | l'ours (m) | медведь | l'orso
+tree | puu | l'arbre (m) | дерево | l'albero
+flower | kukka | la fleur | цветок | il fiore
+sky | taivas | le ciel | небо | il cielo
+island | saari | l'île (f) | остров | l'isola
+mountain | vuori | la montagne | гора | la montagna
+beach | ranta | la plage | пляж | la spiaggia
+# Everyday verbs | Verbi di tutti i giorni
+I have | minulla on | j'ai | у меня есть | io ho
+to do | tehdä | faire | делать | fare
+to see | nähdä | voir | видеть | vedere
+to hear | kuulla | entendre | слышать | sentire
+to read | lukea | lire | читать | leggere
+to write | kirjoittaa | écrire | писать | scrivere
+to give | antaa | donner | давать | dare
+to take | ottaa | prendre | брать | prendere
+to say | sanoa | dire | сказать | dire
+to ask | kysyä | demander | спрашивать | chiedere
+to help | auttaa | aider | помогать | aiutare
+to love | rakastaa | aimer | любить | amare
+to walk | kävellä | marcher | ходить пешком | camminare
+to play | pelata / leikkiä | jouer | играть | giocare
+to open | avata | ouvrir | открыть | aprire
+to close | sulkea | fermer | закрыть | chiudere
+# Where things are | Dove sono le cose
+here | täällä / tässä | ici | здесь | qui
+there | siellä / tuolla | là-bas | там | là
+inside | sisällä | à l'intérieur | внутри | dentro
+outside | ulkona | dehors | на улице | fuori
+near | lähellä | près | близко | vicino
+far | kaukana | loin | далеко | lontano
+up | ylhäällä | en haut | наверху | in alto
+down | alhaalla | en bas | внизу | in basso
+at home | kotona | à la maison | дома | a casa
+in front of | edessä | devant | перед | davanti a
+behind | takana | derrière | сзади | dietro
+under | alla | sous | под | sotto
+# Little words | Piccole parole
+and | ja | et | и | e
+or | tai | ou | или | o
+but | mutta | mais | но | ma
+with | kanssa | avec | с | con
+without | ilman | sans | без | senza
+also | myös | aussi | тоже | anche
+very | todella / erittäin | très | очень | molto
+a little | vähän | un peu | немного | un po'
+a lot | paljon | beaucoup | много | tanto
+only | vain | seulement | только | solo
+again | taas | encore | снова | di nuovo
+nothing | ei mitään | rien | ничего | niente
+# How I feel | Come mi sento
+I'm tired | Olen väsynyt | Je suis fatigué / Je suis fatiguée | Я устал / Я устала | Sono stanco / Sono stanca
+I'm hungry | Minulla on nälkä | J'ai faim | Я хочу есть | Ho fame
+I'm thirsty | Minulla on jano | J'ai soif | Я хочу пить | Ho sete
+I'm cold | Minulla on kylmä | J'ai froid | Мне холодно | Ho freddo
+I'm hot | Minulla on kuuma | J'ai chaud | Мне жарко | Ho caldo
+I'm happy | Olen iloinen | Je suis content / Je suis contente | Я рад / Я рада | Sono contento / Sono contenta
+I'm ill | Olen sairas | Je suis malade | Я болею | Sono malato / Sono malata
+I'm in a hurry | Minulla on kiire | Je suis pressé / Je suis pressée | Я спешу | Ho fretta
+I like it | Pidän siitä | Ça me plaît | Мне нравится | Mi piace
+I love you | Rakastan sinua | Je t'aime | Я тебя люблю | Ti amo
+it hurts | sattuu | ça fait mal | больно | fa male
+I'm ready | Olen valmis | Je suis prêt / Je suis prête | Я готов / Я готова | Sono pronto / Sono pronta
+# Countries and languages | Paesi e lingue
+Finland | Suomi | la Finlande | Финляндия | la Finlandia
+Italy | Italia | l'Italie (f) | Италия | l'Italia
+France | Ranska | la France | Франция | la Francia
+Russia | Venäjä | la Russie | Россия | la Russia
+England | Englanti | l'Angleterre (f) | Англия | l'Inghilterra
+Sweden | Ruotsi | la Suède | Швеция | la Svezia
+Germany | Saksa | l'Allemagne (f) | Германия | la Germania
+Spain | Espanja | l'Espagne (f) | Испания | la Spagna
+in Finnish | suomeksi | en finnois | по-фински | in finlandese
+in English | englanniksi | en anglais | по-английски | in inglese
+country | maa | le pays | страна | il paese
+world | maailma | le monde | мир | il mondo
 `,
 sentences: `
 My name is Anna. | Minun nimeni on Anna. | Je m'appelle Anna. | Меня зовут Анна. | Mi chiamo Anna.
@@ -146,6 +371,36 @@ The house is small but beautiful. | Talo on pieni mutta kaunis. | La maison est 
 I drink tea in the morning. | Juon aamulla teetä. | Je bois du thé le matin. | Утром я пью чай. | La mattina bevo il tè.
 Please speak slowly. | Puhu hitaasti, kiitos. | Parlez lentement, s'il vous plaît. | Говорите медленно, пожалуйста. | Parli lentamente, per favore.
 I don't eat meat. | En syö lihaa. | Je ne mange pas de viande. | Я не ем мясо. | Non mangio carne.
+Hi, how are you today? | Moi, mitä kuuluu tänään? | Salut, comment ça va aujourd'hui ? | Привет, как дела сегодня? | Ciao, come va oggi?
+What are you doing tonight? | Mitä teet tänä iltana? | Tu fais quoi ce soir ? | Что ты делаешь сегодня вечером? | Che fai stasera?
+Do you want to have a coffee? | Haluatko kahville? | Tu veux prendre un café ? | Хочешь выпить кофе? | Vuoi prendere un caffè?
+Come to our place on Saturday! | Tule meille lauantaina! | Viens chez nous samedi ! | Приходи к нам в субботу! | Vieni da noi sabato!
+Where are you from? | Mistä olet kotoisin? | Tu viens d'où ? | Откуда ты? | Di dove sei?
+I am from Italy. | Olen kotoisin Italiasta. | Je viens d'Italie. | Я из Италии. | Sono italiano. / Sono italiana.
+This is my friend. | Tämä on minun ystäväni. | C'est mon ami. | Это мой друг. | Questo è il mio amico.
+What is your name? | Mikä sinun nimesi on? | Comment tu t'appelles ? | Как тебя зовут? | Come ti chiami?
+What do you like? | Mistä sinä pidät? | Qu'est-ce que tu aimes ? | Что тебе нравится? | Che cosa ti piace?
+I like music. | Pidän musiikista. | J'aime la musique. | Мне нравится музыка. | Mi piace la musica.
+The food is very good. | Ruoka on todella hyvää. | C'est très bon. | Еда очень вкусная. | Il cibo è molto buono.
+Would you like more? | Haluatko lisää? | Tu en veux encore ? | Хочешь ещё? | Ne vuoi ancora?
+No thank you, I'm full. | Ei kiitos, olen täynnä. | Non merci, je n'ai plus faim. | Нет, спасибо, больше не хочу. | No grazie, sono pieno. / No grazie, sono piena.
+What time is it? | Paljonko kello on? | Quelle heure est-il ? | Который час? | Che ore sono?
+It is three o'clock. | Kello on kolme. | Il est trois heures. | Сейчас три часа. | Sono le tre.
+I'm coming in ten minutes. | Tulen kymmenen minuutin päästä. | J'arrive dans dix minutes. | Я приду через десять минут. | Arrivo tra dieci minuti.
+Where is the bathroom? | Missä vessa on? | Où sont les toilettes ? | Где туалет? | Dov'è il bagno?
+Do you have a dog? | Onko sinulla koira? | Tu as un chien ? | У тебя есть собака? | Hai un cane?
+We have a black cat. | Meillä on musta kissa. | Nous avons un chat noir. | У нас чёрная кошка. | Abbiamo un gatto nero.
+What is this in Finnish? | Mikä tämä on suomeksi? | C'est quoi en finnois ? | Как это по-фински? | Come si dice in finlandese?
+It is very beautiful here. | Täällä on todella kaunista. | C'est très beau ici. | Здесь очень красиво. | Qui è molto bello.
+Let's go to the sauna! | Mennään saunaan! | On va au sauna ! | Пойдём в сауну! | Andiamo in sauna!
+I'm going home now. | Menen nyt kotiin. | Je rentre à la maison maintenant. | Я сейчас иду домой. | Adesso vado a casa.
+Thank you for the food! | Kiitos ruoasta! | Merci pour le repas ! | Спасибо за еду! | Grazie per il cibo!
+It was nice to see you. | Oli kiva nähdä. | C'était sympa de te voir. | Было приятно тебя увидеть. | È stato bello vederti.
+Write to me! | Kirjoita minulle! | Écris-moi ! | Напиши мне! | Scrivimi!
+Happy birthday! | Hyvää syntymäpäivää! | Joyeux anniversaire ! | С днём рождения! | Buon compleanno!
+Can I sit here? | Voinko istua tähän? | Je peux m'asseoir ici ? | Можно здесь сесть? | Posso sedermi qui?
+I need help. | Tarvitsen apua. | J'ai besoin d'aide. | Мне нужна помощь. | Ho bisogno di aiuto.
+My phone is not working. | Puhelimeni ei toimi. | Mon téléphone ne marche pas. | Мой телефон не работает. | Il mio telefono non funziona.
 `,
 texts: `
 # My morning | La mia mattina
@@ -171,6 +426,23 @@ Yes, thank you. | Kyllä, kiitos. | Oui, merci. | Да, спасибо. | Sì, g
 How much is it? | Paljonko se maksaa? | C'est combien ? | Сколько это стоит? | Quant'è?
 Eight euros. | Kahdeksan euroa. | Huit euros. | Восемь евро. | Otto euro.
 Have a nice day! | Hyvää päivänjatkoa! | Bonne journée ! | Хорошего дня! | Buona giornata!
+# Coffee with a friend | Un caffè con un'amica
+Hi Laura, nice to see you! | Moi Laura, kiva nähdä! | Salut Laura, contente de te voir ! | Привет, Лаура, рада тебя видеть! | Ciao Laura, che bello vederti!
+Hi! How are you? | Moi! Mitä sinulle kuuluu? | Salut ! Comment vas-tu ? | Привет! Как у тебя дела? | Ciao! Come stai?
+I'm fine, but a little tired. | Hyvää, mutta olen vähän väsynyt. | Ça va, mais je suis un peu fatiguée. | Хорошо, но я немного устала. | Bene, ma sono un po' stanca.
+Do you want coffee or tea? | Haluatko kahvia vai teetä? | Tu veux du café ou du thé ? | Ты хочешь кофе или чай? | Vuoi un caffè o un tè?
+Coffee, please. | Kahvia, kiitos. | Du café, s'il te plaît. | Кофе, пожалуйста. | Un caffè, grazie.
+What are you doing at the weekend? | Mitä teet viikonloppuna? | Tu fais quoi ce week-end ? | Что ты делаешь в выходные? | Che fai nel fine settimana?
+Nothing special. Let's go to the beach! | En mitään erikoista. Mennään rannalle! | Rien de spécial. On va à la plage ! | Ничего особенного. Пойдём на пляж! | Niente di speciale. Andiamo in spiaggia!
+Good idea! | Hyvä idea! | Bonne idée ! | Хорошая идея! | Buona idea!
+# Dinner at a friend's home | Cena a casa di amici
+Welcome! Come in. | Tervetuloa! Tule sisään. | Bienvenue ! Entre. | Добро пожаловать! Заходи. | Benvenuto! Entra.
+Thank you. Your home is very beautiful. | Kiitos. Teillä on todella kaunis koti. | Merci. Votre maison est très belle. | Спасибо. У вас очень красивый дом. | Grazie. La vostra casa è molto bella.
+This is my wife and these are our children. | Tämä on vaimoni ja nämä ovat lapsemme. | Voici ma femme et voici nos enfants. | Это моя жена, а это наши дети. | Questa è mia moglie e questi sono i nostri figli.
+Nice to meet you all. | Hauska tavata teitä kaikkia. | Ravi de vous rencontrer tous. | Приятно со всеми познакомиться. | Piacere di conoscervi tutti.
+We have fish and potatoes. | Meillä on kalaa ja perunoita. | Nous avons du poisson et des pommes de terre. | У нас рыба и картошка. | Abbiamo pesce e patate.
+It tastes very good! | Se maistuu todella hyvältä! | C'est vraiment délicieux ! | Очень вкусно! | È davvero buonissimo!
+Thank you for a lovely evening. | Kiitos mukavasta illasta. | Merci pour cette belle soirée. | Спасибо за прекрасный вечер. | Grazie della bella serata.
 `},
 A2: {
 words: `
@@ -265,6 +537,133 @@ difficult | vaikea | difficile | трудный
 important | tärkeä | important | важный
 to like | pitää | aimer bien | нравиться
 to hope | toivoa | espérer | надеяться
+# Free time
+hobby | harrastus | le loisir | хобби
+music | musiikki | la musique | музыка
+film | elokuva | le film | фильм
+book | kirja | le livre | книга
+game | peli | le jeu | игра
+to swim | uida | nager | плавать
+to run | juosta | courir | бегать
+to dance | tanssia | danser | танцевать
+to sing | laulaa | chanter | петь
+to take photos | valokuvata | prendre des photos | фотографировать
+to win | voittaa | gagner | выигрывать
+team | joukkue | l'équipe (f) | команда
+# Making plans
+invitation | kutsu | l'invitation (f) | приглашение
+to invite | kutsua | inviter | приглашать
+party | juhlat | la fête | вечеринка
+birthday | syntymäpäivä | l'anniversaire (m) | день рождения
+present (gift) | lahja | le cadeau | подарок
+guest | vieras | l'invité (m) | гость
+to meet | tavata | rencontrer | встречать
+to call | soittaa | appeler | звонить
+together | yhdessä | ensemble | вместе
+alone | yksin | seul | в одиночку
+idea | idea | l'idée (f) | идея
+free (not busy) | vapaa | libre | свободный
+# Family and people
+parents | vanhemmat | les parents (m) | родители
+grandmother | mummo / isoäiti | la grand-mère | бабушка
+grandfather | ukki / isoisä | le grand-père | дедушка
+husband | aviomies | le mari | муж
+wife | vaimo | l'épouse (f) | жена
+baby | vauva | le bébé | младенец
+boy | nuori poika | le garçon | мальчик
+girl | tyttö | la jeune fille | девочка
+uncle | setä / eno | l'oncle (m) | дядя
+aunt | täti | la tante | тётя
+people | ihmiset | les gens (m) | люди
+young | nuori | jeune | молодой
+# In the city
+bank | pankki | la banque | банк
+post office | posti | la poste | почта
+hospital | sairaala | l'hôpital (m) | больница
+library | kirjasto | la bibliothèque | библиотека
+restaurant | ravintola | le restaurant | ресторан
+church | kirkko | l'église (f) | церковь
+museum | museo | le musée | музей
+park | puisto | le parc | парк
+market | tori | le marché | рынок
+swimming pool | uimahalli | la piscine | бассейн
+bridge | silta | le pont | мост
+corner | kulma | le coin | угол
+# Things at home
+fridge | jääkaappi | le réfrigérateur | холодильник
+oven | uuni | le four | духовка
+washing machine | pesukone | la machine à laver | стиральная машина
+shower | suihku | la douche | душ
+towel | pyyhe | la serviette | полотенце
+soap | saippua | le savon | мыло
+lamp | lamppu | la lampe | лампа
+sofa | sohva | le canapé | диван
+mirror | peili | le miroir | зеркало
+floor | lattia | le sol | пол
+wall | seinä | le mur | стена
+stairs | portaat | l'escalier (m) | лестница
+# More everyday verbs
+to begin | alkaa | commencer | начинать
+to finish | lopettaa | finir | заканчивать
+to sit | istua | être assis | сидеть
+to stand | seistä | être debout | стоять
+to wash | pestä | laver | мыть
+to look for | etsiä | chercher | искать
+to find | löytää | trouver | находить
+to lose | hukata | perdre | терять
+to bring | tuoda | apporter | приносить
+to send | lähettää | envoyer | отправлять
+to try | yrittää | tenter | пытаться
+to show | näyttää | montrer | показывать
+to need | tarvita | avoir besoin de | нуждаться
+to remember | muistaa | se souvenir | помнить
+to think | ajatella | penser | думать
+to laugh | nauraa | rire | смеяться
+to cry | itkeä | pleurer | плакать
+to drive | ajaa | conduire | водить машину
+# More describing words
+long | pitkä | long | длинный
+short | lyhyt | court | короткий
+fast | nopea | rapide | быстрый
+slow | hidas | lent | медленный
+strong | vahva | fort | сильный
+weak | heikko | faible | слабый
+clean | puhdas | propre | чистый
+dirty | likainen | sale | грязный
+full | täysi | plein | полный
+empty | tyhjä | vide | пустой
+dark | pimeä | sombre | тёмный
+heavy | raskas | lourd | тяжёлый
+funny | hauska | drôle | смешной
+quiet | hiljainen | calme | тихий
+right (correct) | oikea | correct | правильный
+wrong | väärä | faux | неправильный
+# When and how often
+soon | pian | bientôt | скоро
+already | jo | déjà | уже
+still (even now) | vielä | encore maintenant | всё ещё
+then | sitten | ensuite | потом
+before | ennen | avant | до
+after | jälkeen | après | после
+every day | joka päivä | tous les jours | каждый день
+usually | tavallisesti | d'habitude | обычно
+last week | viime viikolla | la semaine dernière | на прошлой неделе
+next year | ensi vuonna | l'année prochaine | в следующем году
+a long time ago | kauan sitten | il y a longtemps | давно
+immediately | heti | tout de suite | сразу
+# Cooking and eating out
+menu | ruokalista | le menu | меню
+waiter | tarjoilija | le serveur | официант
+to order | tilata | commander | заказывать
+dessert | jälkiruoka | le dessert | десерт
+salad | salaatti | la salade | салат
+cake | kakku | le gâteau | торт
+ice cream | jäätelö | la glace | мороженое
+juice | mehu | le jus | сок
+vegetable | vihannes | le légume | овощ
+mushroom | sieni | le champignon | гриб
+sweet | makea | sucré | сладкий
+delicious | herkullinen | délicieux | вкусный
 `,
 sentences: `
 I have a headache. | Minulla on päänsärky. | J'ai mal à la tête. | У меня болит голова.
@@ -283,6 +682,30 @@ Could you repeat that, please? | Voisitko toistaa sen? | Vous pouvez répéter, 
 I never eat breakfast. | En syö koskaan aamiaista. | Je ne prends jamais de petit-déjeuner. | Я никогда не завтракаю.
 My suitcase is still at the airport. | Matkalaukkuni on vielä lentokentällä. | Ma valise est encore à l'aéroport. | Мой чемодан ещё в аэропорту.
 We will call you tomorrow morning. | Soitamme sinulle huomenaamulla. | Nous vous appellerons demain matin. | Мы позвоним вам завтра утром.
+Shall we go to the cinema tomorrow? | Mennäänkö huomenna elokuviin? | On va au cinéma demain ? | Пойдём завтра в кино?
+That sounds good, what time? | Kuulostaa hyvältä, mihin aikaan? | Ça me va, à quelle heure ? | Звучит хорошо, во сколько?
+Sorry, I can't come today. | Anteeksi, en pääse tänään tulemaan. | Désolé, je ne peux pas venir aujourd'hui. / Désolée, je ne peux pas venir aujourd'hui. | Извини, я не могу прийти сегодня.
+What do you do in your free time? | Mitä teet vapaa-ajalla? | Que fais-tu pendant ton temps libre ? | Что ты делаешь в свободное время?
+I go swimming every Tuesday. | Käyn uimassa joka tiistai. | Je vais nager tous les mardis. | Каждый вторник я хожу плавать.
+Where did you grow up? | Missä sinä kasvoit? | Où as-tu grandi ? | Где ты вырос? / Где ты выросла?
+How long have you lived here? | Kuinka kauan olet asunut täällä? | Tu habites ici depuis combien de temps ? | Как давно ты здесь живёшь?
+I can't find my keys. | En löydä avaimiani. | Je ne trouve pas mes clés. | Я не могу найти свои ключи.
+Do you need anything from the shop? | Tarvitsetko jotain kaupasta? | Tu as besoin de quelque chose au magasin ? | Тебе нужно что-нибудь из магазина?
+Turn left at the corner. | Käänny kulmasta vasemmalle. | Tournez à gauche au coin de la rue. | На углу поверните налево.
+Is this seat free? | Onko tämä paikka vapaa? | Cette place est libre ? | Это место свободно?
+What would you recommend? | Mitä suosittelisit? | Qu'est-ce que vous me conseillez ? | Что вы посоветуете?
+I would like to order the fish. | Haluaisin tilata kalan. | Je voudrais commander le poisson. | Я хочу заказать рыбу.
+The film was really funny. | Elokuva oli todella hauska. | Le film était vraiment drôle. | Фильм был очень смешной.
+We visited my grandmother last week. | Kävimme viime viikolla mummoni luona. | La semaine dernière, nous avons rendu visite à ma grand-mère. | На прошлой неделе мы были у бабушки.
+She has long hair and blue eyes. | Hänellä on pitkät hiukset ja siniset silmät. | Elle a les cheveux longs et les yeux bleus. | У неё длинные волосы и голубые глаза.
+Don't forget your umbrella. | Älä unohda sateenvarjoasi. | N'oublie pas ton parapluie. | Не забудь зонт.
+I'll be there in half an hour. | Olen siellä puolen tunnin päästä. | Je serai là dans une demi-heure. | Я буду там через полчаса.
+Can I bring something? | Voinko tuoda jotain? | Je peux apporter quelque chose ? | Мне что-нибудь принести?
+What's the weather like there? | Millainen sää siellä on? | Quel temps fait-il là-bas ? | Какая там погода?
+I'm looking for a present for my sister. | Etsin lahjaa siskolleni. | Je cherche un cadeau pour ma sœur. | Я ищу подарок для сестры.
+Call me when you arrive. | Soita minulle, kun saavut. | Appelle-moi quand tu arrives. | Позвони мне, когда приедешь.
+I have never been to France. | En ole koskaan käynyt Ranskassa. | Je ne suis jamais allé en France. / Je ne suis jamais allée en France. | Я никогда не был во Франции. / Я никогда не была во Франции.
+You speak very well! | Puhut todella hyvin! | Tu parles très bien ! | Ты очень хорошо говоришь!
 `,
 texts: `
 # A weekend at the cottage
@@ -308,6 +731,14 @@ She did not know anybody. | Hän ei tuntenut ketään. | Elle ne connaissait per
 A colleague showed her the kitchen and the coffee machine. | Työkaveri näytti hänelle keittiön ja kahvinkeittimen. | Un collègue lui a montré la cuisine et la machine à café. | Коллега показал ей кухню и кофеварку.
 At lunch they talked about their families. | Lounaalla he puhuivat perheistään. | À midi, ils ont parlé de leurs familles. | За обедом они говорили о своих семьях.
 Now Laura likes her job and her colleagues. | Nyt Laura pitää työstään ja työkavereistaan. | Maintenant, Laura aime son travail et ses collègues. | Теперь Лауре нравятся её работа и коллеги.
+# Birthday party
+On Saturday it was my friend's birthday. | Lauantaina oli ystäväni syntymäpäivä. | Samedi, c'était l'anniversaire de mon ami. | В субботу был день рождения моего друга.
+He invited ten people to his home. | Hän kutsui kymmenen ihmistä kotiinsa. | Il a invité dix personnes chez lui. | Он пригласил домой десять человек.
+I brought a cake and a small present. | Toin kakun ja pienen lahjan. | J'ai apporté un gâteau et un petit cadeau. | От меня были торт и маленький подарок.
+We ate, talked and listened to music. | Söimme, juttelimme ja kuuntelimme musiikkia. | Nous avons mangé, discuté et écouté de la musique. | Мы ели, разговаривали и слушали музыку.
+Later some people started to dance. | Myöhemmin jotkut alkoivat tanssia. | Plus tard, certains ont commencé à danser. | Позже некоторые начали танцевать.
+The neighbours were not angry, because they were there too. | Naapurit eivät olleet vihaisia, koska hekin olivat siellä. | Les voisins n'étaient pas en colère, parce qu'ils étaient là aussi. | Соседи не сердились, потому что они тоже были там.
+It was a wonderful evening. | Se oli ihana ilta. | C'était une soirée merveilleuse. | Это был чудесный вечер.
 `},
 B1: {
 words: `
@@ -345,7 +776,7 @@ trust | luottamus | la confiance | доверие
 to trust | luottaa | faire confiance | доверять
 to argue | riidellä | se disputer | ссориться
 to forgive | antaa anteeksi | pardonner | прощать
-lonely | yksinäinen | seul | одинокий
+lonely | yksinäinen | solitaire | одинокий
 to grow up | kasvaa aikuiseksi | grandir | взрослеть
 childhood | lapsuus | l'enfance (f) | детство
 honest | rehellinen | honnête | честный
@@ -370,7 +801,7 @@ computer | tietokone | l'ordinateur (m) | компьютер
 password | salasana | le mot de passe | пароль
 to download | ladata | télécharger | скачивать
 to share | jakaa | partager | делиться
-to search | etsiä | chercher | искать
+to search online | hakea netistä | rechercher en ligne | искать в интернете
 to work (function) | toimia | fonctionner | функционировать
 to repair | korjata | réparer | ремонтировать
 useful | hyödyllinen | utile | полезный
@@ -402,6 +833,114 @@ meanwhile | sillä välin | pendant ce temps | тем временем
 as soon as | heti kun | dès que | как только
 unless | ellei | à moins que | если не
 almost | melkein | presque | почти
+# Friends and social life
+to get to know | tutustua | faire connaissance | знакомиться
+acquaintance | tuttava | la connaissance | знакомый
+to chat | jutella | bavarder | болтать
+to joke | vitsailla | plaisanter | шутить
+to promise | luvata | promettre | обещать
+secret | salaisuus | le secret | секрет
+to surprise | yllättää | surprendre | удивлять
+to thank | kiittää | remercier | благодарить
+to apologise | pyytää anteeksi | s'excuser | извиняться
+to get along | tulla toimeen | s'entendre bien | ладить
+to spend time | viettää aikaa | passer du temps | проводить время
+to cancel | peruuttaa | annuler | отменять
+# Feelings in detail
+worried | huolissaan | inquiet | обеспокоенный
+disappointed | pettynyt | déçu | разочарованный
+proud | ylpeä | fier | гордый
+jealous | mustasukkainen | jaloux | ревнивый
+surprised | yllättynyt | surpris | удивлённый
+nervous | hermostunut | nerveux | нервный
+embarrassed | nolostunut | gêné | смущённый
+excited | innostunut | enthousiaste | воодушевлённый
+calm | rauhallinen | tranquille | спокойный
+feeling | tunne | le sentiment | чувство
+mood | mieliala | l'humeur (f) | настроение
+to worry | huolehtia | s'inquiéter | беспокоиться
+# Health and wellbeing
+illness | sairaus | la maladie | болезнь
+flu | flunssa | la grippe | грипп
+cough | yskä | la toux | кашель
+to hurt oneself | loukata itsensä | se blesser | пораниться
+injury | vamma | la blessure | травма
+allergy | allergia | l'allergie (f) | аллергия
+exercise | liikunta | l'exercice physique (m) | физическая нагрузка
+to smoke | tupakoida | fumer | курить
+to lose weight | laihtua | maigrir | худеть
+sleep | uni | le sommeil | сон
+to breathe | hengittää | respirer | дышать
+to recover | toipua | guérir | выздоравливать
+# Travel problems and traffic
+departure | lähtö | le départ | отправление
+luggage | matkatavarat | les bagages (m) | багаж
+border | raja | la frontière | граница
+traffic jam | ruuhka | l'embouteillage (m) | пробка
+accident | onnettomuus | l'accident (m) | авария
+to miss (a train) | myöhästyä | rater | опоздать
+to change trains | vaihtaa junaa | changer de train | делать пересадку
+direction | suunta | la direction | направление
+to get lost | eksyä | se perdre | заблудиться
+petrol | bensiini | l'essence (f) | бензин
+driving licence | ajokortti | le permis de conduire | водительские права
+speed | nopeus | la vitesse | скорость
+# Education and memory
+university | yliopisto | l'université (f) | университет
+exam | tentti | l'examen (m) | экзамен
+to pass (an exam) | läpäistä | réussir | сдать
+to fail | epäonnistua | échouer | потерпеть неудачу
+grade | arvosana | la note | оценка
+subject | oppiaine | la matière | предмет
+homework | läksyt | les devoirs (m) | домашнее задание
+to practise | harjoitella | s'entraîner | тренироваться
+to translate | kääntää | traduire | переводить
+pronunciation | ääntäminen | la prononciation | произношение
+mistake | virhe | l'erreur (f) | ошибка
+meaning | merkitys | la signification | значение
+# Useful verbs
+to happen | tapahtua | se passer | происходить
+to change | muuttua | changer | меняться
+to become | tulla joksikin | devenir | становиться
+to believe | uskoa | croire | верить
+to choose | valita | choisir | выбирать
+to continue | jatkaa | continuer | продолжать
+to stop | pysähtyä | s'arrêter | останавливаться
+to borrow | lainata | emprunter | одалживать
+to throw | heittää | jeter | бросать
+to break | rikkoa | casser | ломать
+to fall | pudota | tomber | падать
+to notice | huomata | remarquer | замечать
+to succeed | onnistua | avoir du succès | добиться успеха
+to describe | kuvailla | décrire | описывать
+to belong to | kuulua | appartenir à | принадлежать
+to grow | kasvaa | pousser | расти
+# Describing people and things
+clever | älykäs | intelligent | умный
+lazy | laiska | paresseux | ленивый
+shy | ujo | timide | застенчивый
+brave | rohkea | courageux | смелый
+polite | kohtelias | poli | вежливый
+rich | rikas | riche | богатый
+poor | köyhä | pauvre | бедный
+famous | kuuluisa | célèbre | известный
+strange | outo | étrange | странный
+similar | samanlainen | semblable | похожий
+different | erilainen | différent | разный
+necessary | välttämätön | nécessaire | необходимый
+# Culture and celebrations
+Christmas | joulu | Noël | Рождество
+Easter | pääsiäinen | Pâques | Пасха
+New Year | uusivuosi | le Nouvel An | Новый год
+wedding | häät | les noces (f) | свадьба
+tradition | perinne | la tradition | традиция
+to celebrate | juhlia | fêter | праздновать
+concert | konsertti | le concert | концерт
+exhibition | näyttely | l'exposition (f) | выставка
+author | kirjailija | l'écrivain (m) | писатель
+song | laulu | la chanson | песня
+story | tarina | l'histoire (f) | история
+culture | kulttuuri | la culture | культура
 `,
 sentences: `
 In my opinion, this is a good idea. | Minun mielestäni tämä on hyvä idea. | À mon avis, c'est une bonne idée. | По-моему, это хорошая идея.
@@ -418,6 +957,26 @@ You should save the file before closing it. | Sinun pitäisi tallentaa tiedosto 
 The most important thing is to be honest. | Tärkeintä on olla rehellinen. | Le plus important, c'est d'être honnête. | Самое важное — быть честным.
 As soon as I get home, I will call you. | Soitan sinulle heti, kun pääsen kotiin. | Dès que je rentre, je t'appelle. | Я позвоню тебе, как только приду домой.
 We need to find another solution. | Meidän täytyy löytää toinen ratkaisu. | Nous devons trouver une autre solution. | Нам нужно найти другое решение.
+It depends on the weather. | Se riippuu säästä. | Ça dépend du temps. | Это зависит от погоды.
+I'm not sure, but I think so. | En ole varma, mutta luulen niin. | Je ne suis pas sûr, mais je crois que oui. / Je ne suis pas sûre, mais je crois que oui. | Точно не знаю, но думаю, что да.
+We got lost on the way to the hotel. | Eksyimme matkalla hotelliin. | Nous nous sommes perdus en allant à l'hôtel. | Мы заблудились по дороге в гостиницу.
+I missed the last bus. | Myöhästyin viimeisestä bussista. | J'ai raté le dernier bus. | Последний автобус уже ушёл без меня.
+What happened to you? | Mitä sinulle tapahtui? | Qu'est-ce qui t'est arrivé ? | Что с тобой случилось?
+You don't have to worry about it. | Sinun ei tarvitse huolehtia siitä. | Tu n'as pas besoin de t'en inquiéter. | Тебе не нужно об этом беспокоиться.
+Let me know if you need help. | Kerro minulle, jos tarvitset apua. | Dis-moi si tu as besoin d'aide. | Дай мне знать, если тебе нужна помощь.
+We have known each other since school. | Olemme tunteneet toisemme kouluajoista lähtien. | Nous nous connaissons depuis l'école. | Мы знаем друг друга со школы.
+When I was a child, we lived in a village. | Kun olin lapsi, asuimme kylässä. | Quand j'étais enfant, nous habitions dans un village. | Когда я был ребёнком, мы жили в деревне. / Когда я была ребёнком, мы жили в деревне.
+This is the book I told you about. | Tämä on se kirja, josta kerroin sinulle. | C'est le livre dont je t'ai parlé. | Это та книга, о которой я тебе говорил. / Это та книга, о которой я тебе говорила.
+I would rather stay at home tonight. | Jäisin mieluummin kotiin tänä iltana. | Je préférerais rester à la maison ce soir. | Сегодня вечером лучше остаться дома.
+He promised to call, but he forgot. | Hän lupasi soittaa, mutta unohti. | Il a promis d'appeler, mais il a oublié. | Он обещал позвонить, но забыл.
+How do you say this word correctly? | Miten tämä sana sanotaan oikein? | Comment prononce-t-on ce mot correctement ? | Как правильно произносится это слово?
+I didn't mean to hurt your feelings. | En halunnut loukata sinua. | Je ne voulais pas te blesser. | Мне не хотелось тебя обидеть.
+The room was cleaner than I expected. | Huone oli siistimpi kuin odotin. | La chambre était plus propre que prévu. | Комната была чище, чем я ожидал. / Комната была чище, чем я ожидала.
+You should see a doctor if it doesn't get better. | Sinun pitäisi mennä lääkäriin, jos se ei parane. | Tu devrais voir un médecin si ça ne va pas mieux. | Тебе следует пойти к врачу, если не станет лучше.
+What kind of films do you prefer? | Millaisista elokuvista pidät eniten? | Quel genre de films préfères-tu ? | Какие фильмы ты предпочитаешь?
+I agree with you, but there is one problem. | Olen samaa mieltä kanssasi, mutta on yksi ongelma. | Je suis d'accord avec toi, mais il y a un problème. | Я с тобой согласен, но есть одна проблема. / Я с тобой согласна, но есть одна проблема.
+We haven't decided yet where to go. | Emme ole vielä päättäneet, minne menemme. | Nous n'avons pas encore décidé où aller. | Мы ещё не решили, куда поехать.
+Thank you for everything you have done. | Kiitos kaikesta, mitä olet tehnyt. | Merci pour tout ce que tu as fait. | Спасибо за всё, что ты сделал. / Спасибо за всё, что ты сделала.
 `,
 texts: `
 # Working from home
@@ -478,7 +1037,7 @@ evidence | todiste | la preuve | доказательство
 result | tulos | le résultat | результат
 cause | aiheuttaja | la cause | первопричина
 consequence | seuraus | la conséquence | последствие
-to discover | löytää | découvrir | открывать
+to discover | havaita | découvrir | обнаруживать
 to compare | verrata | comparer | сравнивать
 to prove | todistaa | prouver | доказывать
 to assume | olettaa | supposer | предполагать
@@ -537,6 +1096,101 @@ in general | yleensä | en général | в целом
 regarding | koskien | concernant | относительно
 as long as | niin kauan kuin | tant que | до тех пор пока
 otherwise | muuten | sinon | иначе
+# Friendship and relationships
+to rely on | tukeutua | compter sur | полагаться
+to support someone | olla tukena | être là pour quelqu'un | быть опорой
+to break up | erota | rompre | расставаться
+to disappoint | tuottaa pettymys | décevoir | разочаровывать
+to betray | pettää | trahir | предавать
+misunderstanding | väärinkäsitys | le malentendu | недоразумение
+to interrupt | keskeyttää | interrompre | перебивать
+to respect | kunnioittaa | respecter | уважать
+respect | kunnioitus | le respect | уважение
+loyal | uskollinen | fidèle | верный
+to gossip | juoruilla | faire des commérages | сплетничать
+to reconcile | tehdä sovinto | se réconcilier | помириться
+# Everyday expressions
+to be honest | rehellisesti sanottuna | pour être honnête | честно говоря
+by the way | sivumennen sanoen | au fait | кстати
+as far as I know | tietääkseni | autant que je sache | насколько я знаю
+it's up to you | se on sinusta kiinni | c'est à toi de voir | решать тебе
+it makes no sense | siinä ei ole järkeä | ça n'a pas de sens | это не имеет смысла
+sooner or later | ennemmin tai myöhemmin | tôt ou tard | рано или поздно
+better late than never | parempi myöhään kuin ei milloinkaan | mieux vaut tard que jamais | лучше поздно, чем никогда
+I don't care | aivan sama minulle | ça m'est égal | мне всё равно
+to my surprise | yllätyksekseni | à ma grande surprise | к моему удивлению
+that's not the point | siitä ei ole kyse | là n'est pas la question | дело не в этом
+at the last minute | viime hetkellä | à la dernière minute | в последний момент
+from time to time | silloin tällöin | de temps en temps | время от времени
+# Health and science
+treatment | hoito | le traitement | лечение
+surgery | leikkaus | l'opération (f) | операция
+disease prevention | sairauksien ehkäisy | la prévention des maladies | профилактика заболеваний
+side effect | sivuvaikutus | l'effet secondaire (m) | побочный эффект
+vaccine | rokote | le vaccin | вакцина
+brain | aivot | le cerveau | мозг
+memory | muisti | la mémoire | память
+habit | tapa | l'habitude (f) | привычка
+addiction | riippuvuus | la dépendance | зависимость
+experiment | koe | l'expérience scientifique (f) | эксперимент
+to analyse | analysoida | analyser | анализировать
+to measure | mitata | mesurer | измерять
+# Justice and safety
+crime | rikos | le crime | преступление
+police | poliisi | la police | полиция
+thief | varas | le voleur | вор
+to steal | varastaa | voler | красть
+victim | uhri | la victime | жертва
+witness | todistaja | le témoin | свидетель
+court | oikeus | le tribunal | суд
+prison | vankila | la prison | тюрьма
+guilty | syyllinen | coupable | виновный
+innocent | syytön | innocent | невиновный
+fine | sakko | l'amende (f) | штраф
+safety | turvallisuus | la sécurité | безопасность
+# Precise adjectives
+reasonable | järkevä | raisonnable | разумный
+obvious | ilmeinen | évident | очевидный
+essential | olennainen | essentiel | существенный
+flexible | joustava | souple | гибкий
+exhausted | uupunut | épuisé | измученный
+grateful | kiitollinen | reconnaissant | благодарный
+suspicious | epäilyttävä | suspect | подозрительный
+temporary | väliaikainen | temporaire | временный
+permanent | pysyvä | permanent | постоянный
+widespread | laajalle levinnyt | répandu | распространённый
+effective | tehokas | efficace | эффективный
+superficial | pinnallinen | superficiel | поверхностный
+# More precise verbs
+to encourage | rohkaista | encourager | поощрять
+to warn | varoittaa | avertir | предупреждать
+to allow | sallia | permettre | позволять
+to forbid | kieltää tekemästä | interdire | запрещать
+to criticise | kritisoida | critiquer | критиковать
+to increase | lisätä | augmenter | увеличивать
+to reduce | vähentää | réduire | сокращать
+to maintain | ylläpitää | maintenir | сохранять
+to recognise | tunnistaa | reconnaître | узнавать
+to overcome | voittaa vaikeudet | surmonter | преодолевать
+to give up | luovuttaa | abandonner | сдаваться
+to hesitate | epäröidä | hésiter | колебаться
+to blame | syyttää | accuser | обвинять
+to exaggerate | liioitella | exagérer | преувеличивать
+to convince | vakuuttaa | convaincre | убедить
+to adapt | sopeutua | s'adapter | приспосабливаться
+# Media and culture
+article | artikkeli | l'article (m) | статья
+journalist | toimittaja | le journaliste | журналист
+headline | otsikko | le gros titre | заголовок
+source | lähde | la source | источник
+audience | yleisö | le public | публика
+review | arvostelu | la critique | рецензия
+novel | romaani | le roman | роман
+character | hahmo | le personnage | персонаж
+plot | juoni | l'intrigue (f) | сюжет
+masterpiece | mestariteos | le chef-d'œuvre | шедевр
+advertisement | mainos | la publicité | реклама
+rumour | huhu | la rumeur | слух
 `,
 sentences: `
 If I had known earlier, I would have acted differently. | Jos olisin tiennyt aiemmin, olisin toiminut toisin. | Si j'avais su plus tôt, j'aurais agi autrement. | Если бы я знал раньше, я бы поступил иначе. / Если бы я знала раньше, я бы поступила иначе.
@@ -551,6 +1205,22 @@ It is difficult to get used to the dark winter. | Pimeään talveen on vaikea to
 Nobody expected the results to be so good. | Kukaan ei odottanut tulosten olevan niin hyviä. | Personne ne s'attendait à ce que les résultats soient si bons. | Никто не ожидал, что результаты будут такими хорошими.
 The article claims that the economy is recovering. | Artikkelissa väitetään, että talous on elpymässä. | L'article affirme que l'économie se redresse. | В статье утверждается, что экономика восстанавливается.
 I would appreciate it if you could answer by Friday. | Arvostaisin, jos voisitte vastata perjantaihin mennessä. | Je vous serais reconnaissant de répondre avant vendredi. / Je vous serais reconnaissante de répondre avant vendredi. | Буду признателен, если вы ответите до пятницы. / Буду признательна, если вы ответите до пятницы.
+To be honest, I didn't like the ending at all. | Rehellisesti sanottuna en pitänyt lopusta ollenkaan. | Pour être honnête, je n'ai pas du tout aimé la fin. | Честно говоря, конец мне совсем не понравился.
+As far as I know, nothing has been decided yet. | Tietääkseni mitään ei ole vielä päätetty. | Autant que je sache, rien n'a encore été décidé. | Насколько я знаю, ещё ничего не решено.
+I should have listened to your advice. | Minun olisi pitänyt kuunnella neuvoasi. | J'aurais dû écouter ton conseil. | Мне следовало послушать твой совет.
+There must have been a misunderstanding. | On täytynyt tapahtua väärinkäsitys. | Il a dû y avoir un malentendu. | Должно быть, произошло недоразумение.
+She acts as if nothing had happened. | Hän käyttäytyy kuin mitään ei olisi tapahtunut. | Elle fait comme si rien ne s'était passé. | Она ведёт себя так, будто ничего не произошло.
+You can always count on your real friends. | Todellisiin ystäviin voi aina luottaa. | On peut toujours compter sur ses vrais amis. | На настоящих друзей всегда можно положиться.
+It's not that I don't care, I'm just exhausted. | En ole välinpitämätön, olen vain uupunut. | Ce n'est pas que ça m'est égal, je suis juste épuisé. / Ce n'est pas que ça m'est égal, je suis juste épuisée. | Мне не всё равно, просто нет сил.
+No matter what happens, don't give up. | Mitä tahansa tapahtuukin, älä luovuta. | Quoi qu'il arrive, n'abandonne pas. | Что бы ни случилось, не сдавайся.
+The novel is much better than the film. | Romaani on paljon parempi kuin elokuva. | Le roman est bien meilleur que le film. | Роман гораздо лучше фильма.
+Everybody makes mistakes from time to time. | Kaikki tekevät virheitä silloin tällöin. | Tout le monde fait des erreurs de temps en temps. | Все время от времени ошибаются.
+He apologised for having been late. | Hän pyysi anteeksi myöhästymistään. | Il s'est excusé d'être arrivé en retard. | Он извинился за опоздание.
+I wish we could see each other more often. | Kunpa voisimme nähdä useammin. | J'aimerais qu'on puisse se voir plus souvent. | Жаль, что мы не можем видеться чаще.
+The rumour turned out to be false. | Huhu osoittautui vääräksi. | La rumeur s'est révélée fausse. | Слух оказался ложным.
+It took me years to break this habit. | Minulta kesti vuosia päästä eroon tästä tavasta. | J'ai mis des années à perdre cette habitude. | Мне понадобились годы, чтобы избавиться от этой привычки.
+Whether we like it or not, the world is changing. | Pidimme siitä tai emme, maailma muuttuu. | Que cela nous plaise ou non, le monde change. | Нравится нам это или нет, мир меняется.
+What matters is not how much you know, but how you use it. | Tärkeää ei ole se, kuinka paljon tietää, vaan miten sitä käyttää. | Ce qui compte, ce n'est pas ce qu'on sait, mais ce qu'on en fait. | Важно не то, сколько ты знаешь, а то, как ты это используешь.
 `,
 texts: `
 # Artificial intelligence at work

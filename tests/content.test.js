@@ -17,14 +17,14 @@ for (const c of COURSES) {
       assert.ok(d.topics.length >= 7 && d.sentences.length >= 12 && d.texts.length >= 3, l);
     }
   });
-  test(`${c.id}: no duplicate cards`, () => {
+  test(`${c.id}: no duplicate cards or sentences`, () => {
     for (const side of ['target', 'base']) {
       const seen = new Map(), dup = [];
-      for (const l of c.levels) for (const g of getLevel(c, l).topics) for (const x of g.items) {
+      for (const l of c.levels) for (const g of [...getLevel(c, l).topics, { title: 'sentences', items: getLevel(c, l).sentences }]) for (const x of g.items) {
         if (seen.has(x[side])) dup.push(`${x[side]} (${seen.get(x[side])} / ${l} ${g.title})`);
         seen.set(x[side], `${l} ${g.title}`);
       }
-      assert.deepEqual(dup, []);
+      assert.deepEqual(dup, [], `${side}: ${dup.join('; ')}`);
     }
   });
   test(`${c.id}: saying a line perfectly scores 100`, () => {

@@ -1,4 +1,4 @@
-// English for Italian-speaking adults: work, money, health, housing, travel, bureaucracy.
+// English for Italian-speaking adults: everyday life and friends first, then work, money, housing, bureaucracy.
 // Columns: Italian | English. Same row format as from-english.js.
 
 export const COLUMNS = ['it', 'en'];
@@ -6,6 +6,193 @@ export const COLUMNS = ['it', 'en'];
 export const LEVELS = {
 A1: {
 words: `
+# Chiacchierare con gli amici
+ciao! | hi!
+Che si dice? | What's up?
+sto bene | I'm fine
+E tu? | And you?
+davvero? | really?
+fantastico! | great!
+certo | of course
+forse | maybe
+nessun problema | no problem
+andiamo! | let's go!
+cin cin! | cheers!
+a presto | see you soon
+# Frasi utili
+buongiorno (al mattino) | good morning
+buonanotte | good night
+grazie mille | thank you very much
+prego (risposta a grazie) | you're welcome
+mi scusi | excuse me
+mi dispiace | I'm sorry
+non lo so | I don't know
+non capisco | I don't understand
+Che cosa significa? | What does it mean?
+un attimo | just a moment
+Mi può aiutare? | Can you help me?
+buon compleanno! | happy birthday!
+# Io, tu, noi
+io | I
+tu / voi | you
+lui | he
+lei | she
+noi | we
+loro | they
+mio | my
+tuo | your
+suo (di lui) | his
+suo (di lei) | her
+nostro | our
+tutti | everybody
+# Parole per chiedere
+chi | who
+che cosa | what
+dove | where
+quando | when
+perché (domanda) | why
+perché (risposta) | because
+come | how
+quale | which
+quanto tempo | how long
+quante volte | how often
+di chi | whose
+a che ora | what time
+# Contare
+uno | one
+due | two
+tre | three
+quattro | four
+cinque | five
+sei | six
+sette | seven
+otto | eight
+nove | nine
+dieci | ten
+undici | eleven
+dodici | twelve
+venti | twenty
+quaranta | forty
+primo | first
+metà | half
+# Giorni e mesi
+lunedì | Monday
+mercoledì | Wednesday
+venerdì | Friday
+sabato | Saturday
+domenica | Sunday
+fine settimana | weekend
+gennaio | January
+febbraio | February
+aprile | April
+giugno | June
+luglio | July
+agosto | August
+settembre | September
+dicembre | December
+estate | summer
+inverno | winter
+# Colori e descrizioni
+rosso | red
+blu | blue
+verde | green
+bianco | white
+nero | black
+grande | big
+piccolo | small
+buono | good
+cattivo | bad
+nuovo | new
+vecchio | old
+bello | beautiful
+facile | easy
+difficile | difficult
+caldo | hot
+freddo | cold
+# Famiglia e persone
+madre | mother
+padre | father
+fratello | brother
+sorella | sister
+figlio | son
+figlia | daughter
+nonna | grandmother
+nonno | grandfather
+amico / amica | friend
+uomo | man
+donna | woman
+persone | people
+# Cibo di tutti i giorni
+pane | bread
+latte | milk
+formaggio | cheese
+uova | eggs
+pesce | fish
+riso | rice
+patate | potatoes
+mela | apple
+zucchero | sugar
+sale | salt
+colazione | breakfast
+cena | dinner
+birra | beer
+caffè | coffee
+# Corpo e vestiti
+testa | head
+mano | hand
+occhi | eyes
+bocca | mouth
+piede | foot
+gamba | leg
+scarpe | shoes
+camicia | shirt
+pantaloni | trousers
+giacca | jacket
+cappello | hat
+borsa | bag
+# Altri verbi quotidiani
+essere | to be
+mangiare | to eat
+bere | to drink
+dormire | to sleep
+parlare | to speak
+ascoltare | to listen
+leggere | to read
+comprare | to buy
+venire | to come
+volere | to want
+piacere | to like
+sapere | to know
+vivere | to live
+aprire | to open
+chiudere | to close
+giocare | to play
+# In città e nella natura
+strada | street
+negozio | shop
+supermercato | supermarket
+banca | bank
+ospedale | hospital
+mare | sea
+montagna | mountain
+albero | tree
+cane | dog
+gatto | cat
+sole | sun
+pioggia | rain
+# Piccole parole
+e | and
+o | or
+ma | but
+con | with
+senza | without
+anche | also
+molto | very
+sempre | always
+mai | never
+qui | here
+là | there
+adesso | now
 # Presentarsi
 piacere di conoscerla | nice to meet you
 mi chiamo | my name is
@@ -112,6 +299,28 @@ aiutare | to help
 pagare | to pay
 `,
 sentences: `
+Ciao, come va oggi? | Hi, how are you today?
+Di dove sei? | Where are you from?
+Che fai stasera? | What are you doing tonight?
+Vuoi prendere un caffè? | Do you want to get a coffee?
+Vieni da noi sabato! | Come to our place on Saturday!
+Questo è mio marito. | This is my husband.
+Ti piace la musica? | Do you like music?
+Mi piace molto cucinare. | I really like cooking.
+Che ore sono? | What time is it?
+Oggi fa molto freddo. | It's very cold today.
+Ho fame, mangiamo qualcosa. | I'm hungry, let's eat something.
+È davvero buono! | It's really good!
+No grazie, sono a posto così. | No thanks, I'm fine.
+Hai fratelli o sorelle? | Do you have any brothers or sisters?
+Sono stanco, vado a casa. / Sono stanca, vado a casa. | I'm tired, I'm going home.
+È stato bello vederti. | It was nice to see you.
+Ci vediamo la settimana prossima. | See you next week.
+Come si dice in inglese? | How do you say it in English?
+Dov'è il supermercato più vicino? | Where is the nearest supermarket?
+Abbiamo un cane e due gatti. | We have a dog and two cats.
+Posso avere un bicchiere d'acqua? | Can I have a glass of water?
+Scusi, non parlo bene inglese. | Sorry, I don't speak English well.
 Lavoro in un ufficio. | I work in an office.
 Vivo a Milano con mia moglie. | I live in Milan with my wife.
 Ho due figli. | I have two children.
@@ -132,6 +341,16 @@ Abito al terzo piano. | I live on the third floor.
 Il giovedì finisco presto. | On Thursday I finish early.
 `,
 texts: `
+# Un caffè con un amico
+Ciao Tom, che bello vederti! | Hi Tom, it's nice to see you!
+Ciao Anna! Come stai? | Hi Anna! How are you?
+Bene, grazie. E la tua famiglia? | I'm fine, thanks. And how is your family?
+Tutti bene. I bambini sono a scuola. | Everybody is fine. The children are at school.
+Vuoi un caffè o un tè? | Do you want coffee or tea?
+Un tè, per favore. | Tea, please.
+Che fai domenica? | What are you doing on Sunday?
+Niente. Andiamo al mare! | Nothing. Let's go to the sea!
+Ottima idea! | Great idea!
 # Mi presento
 Buongiorno, mi chiamo Paola. | Good morning, my name is Paola.
 Ho quarantacinque anni e vengo da Bologna. | I am forty-five years old and I come from Bologna.
@@ -160,6 +379,131 @@ La sera sono stanco, ma leggo un po'. | In the evening I am tired, but I read a 
 `},
 A2: {
 words: `
+# Uscire con gli amici
+invitare | to invite
+festa | party
+regalo | present
+Sei libero? / Sei libera? | Are you free?
+incontrarsi | to meet up
+uscire | to go out
+offro io | it's on me
+insieme | together
+da solo / da sola | alone
+divertirsi | to have fun
+divertente | funny
+mi piacerebbe | I'd love to
+# Tempo libero e hobby
+musica | music
+film | film
+libro | book
+nuotare | to swim
+correre | to run
+ballare | to dance
+cantare | to sing
+fare una passeggiata | to go for a walk
+andare in bicicletta | to ride a bike
+giardinaggio | gardening
+squadra | team
+vincere | to win
+# In cucina
+pentola | pot
+padella | frying pan
+forchetta | fork
+coltello | knife
+cucchiaio | spoon
+piatto (stoviglia) | plate
+bicchiere | glass
+burro | butter
+aglio | garlic
+cipolla | onion
+bollire | to boil
+friggere | to fry
+gustoso | tasty
+piccante | spicy
+# Che tempo fa
+tempo (meteo) | weather
+nuvoloso | cloudy
+soleggiato | sunny
+ventoso | windy
+nebbia | fog
+neve | snow
+temporale | storm
+piove | it's raining
+ombrello | umbrella
+primavera | spring
+autunno | autumn
+gradi | degrees
+# Come mi sento
+felice | happy
+triste | sad
+arrabbiato | angry
+stanco | tired
+annoiato | bored
+spaventato | scared
+nervoso | nervous
+rilassato | relaxed
+malato | ill
+affamato | hungry
+assetato | thirsty
+innamorato | in love
+# Descrivere le persone
+alto | tall
+basso (di statura) | short
+giovane | young
+magro | slim
+capelli ricci | curly hair
+barba | beard
+occhiali | glasses
+gentile | kind
+timido | shy
+simpatico | friendly
+intelligente | clever
+pigro | lazy
+# Verbi di tutti i giorni
+cominciare | to start
+finire | to finish
+aspettare | to wait
+perdere | to lose
+portare qui | to bring
+mandare | to send
+mostrare | to show
+ricordare | to remember
+imparare | to learn
+capire | to understand
+provare | to try
+scegliere | to choose
+guidare | to drive
+camminare | to walk
+sedersi | to sit down
+svegliarsi | to wake up
+# Quando e quanto
+già | already
+non ancora | not yet
+di nuovo | again
+di solito | usually
+spesso | often
+a volte | sometimes
+ogni giorno | every day
+la settimana scorsa | last week
+l'anno prossimo | next year
+abbastanza | enough
+troppo | too much
+quasi | almost
+un po' | a little
+niente | nothing
+# Telefono e tecnologia
+cellulare | mobile phone
+caricabatterie | charger
+messaggio | text message
+schermo | screen
+computer portatile | laptop
+password | password
+scaricare | to download
+accendere | to turn on
+spegnere | to turn off
+non c'è campo | there's no signal
+sito internet | website
+foto | picture
 # Telefono ed email
 allegato | attachment
 rispondere | to reply
@@ -219,7 +563,7 @@ ricetta (medica) | prescription
 febbre | temperature
 tosse | cough
 mal di gola | sore throat
-raffreddore | cold
+raffreddore | a cold
 pressione alta | high blood pressure
 esame del sangue | blood test
 pastiglia | tablet
@@ -253,6 +597,26 @@ ho dimenticato | I forgot
 ho incontrato | I met
 `,
 sentences: `
+Ti va di uscire stasera? | Do you feel like going out tonight?
+Mi piacerebbe, ma non posso. | I'd love to, but I can't.
+Andiamo al cinema domani? | Shall we go to the cinema tomorrow?
+A che ora ci vediamo? | What time shall we meet?
+Questo giro lo offro io. | This round is on me.
+Posso portare qualcosa? | Can I bring anything?
+Che cosa fai nel tempo libero? | What do you do in your free time?
+Da quanto tempo vivi qui? | How long have you lived here?
+Non trovo il telefono. | I can't find my phone.
+Il film era davvero divertente. | The film was really funny.
+Com'è il tempo lì? | What's the weather like there?
+Mio fratello è più alto di me. | My brother is taller than me.
+Non sono mai stato a Londra. / Non sono mai stata a Londra. | I've never been to London.
+Mandami un messaggio quando arrivi. | Text me when you arrive.
+Ti ricordi di me? | Do you remember me?
+Che cosa mi consiglia? | What would you recommend?
+Giri a sinistra dopo il ponte. | Turn left after the bridge.
+Ci siamo divertiti molto. | We had a lot of fun.
+Parla un po' più lentamente, per favore. | Speak a bit more slowly, please.
+Mi sono svegliato tardi stamattina. / Mi sono svegliata tardi stamattina. | I woke up late this morning.
 Posso lasciare un messaggio? | Can I leave a message?
 Le mando l'email oggi pomeriggio. | I'll send you the email this afternoon.
 Vorrei restituire questa giacca. | I'd like to return this jacket.
@@ -271,6 +635,14 @@ Questo ufficio è più grande del vecchio. | This office is bigger than the old 
 Che cosa ha fatto nel fine settimana? | What did you do at the weekend?
 `,
 texts: `
+# Una cena tra amici
+Sabato abbiamo invitato alcuni amici a cena. | On Saturday we invited some friends for dinner.
+Mio marito ha cucinato la pasta e io ho fatto un dolce. | My husband cooked pasta and I made a dessert.
+Susan ha portato una bottiglia di vino. | Susan brought a bottle of wine.
+All'inizio avevo paura di parlare inglese. | At first I was scared to speak English.
+Poi abbiamo riso tanto e ho dimenticato la paura. | Then we laughed a lot and I forgot my fear.
+Abbiamo parlato di figli, viaggi e vecchi film. | We talked about children, trips and old films.
+Sono andati via a mezzanotte. | They left at midnight.
 # Una telefonata di lavoro
 Buongiorno, posso parlare con la signora Brown? | Good morning, can I speak to Mrs Brown?
 Mi dispiace, è in riunione. | I'm sorry, she's in a meeting.
@@ -299,19 +671,86 @@ Ha spento il telefono e ha letto un libro. | She turned off her phone and read a
 `},
 B1: {
 words: `
-# Colloquio di lavoro
-colloquio | job interview
-curriculum | CV
-esperienza | experience
-punto di forza | strength
-punto debole | weakness
-candidarsi | to apply
-assumere (personale) | to hire
-competenze | skills
-laurea | degree
-disponibile | available
-a tempo pieno | full-time
-periodo di prova | probation period
+# Amicizie e relazioni
+conoscersi | to get to know
+migliore amico | best friend
+compagno / compagna (partner) | partner
+fidarsi di | to trust
+litigare | to argue
+fare pace | to make up
+chiedere scusa | to apologise
+prendere in giro | to tease
+mantenere un segreto | to keep a secret
+sentire la mancanza di | to miss
+rimanere in contatto | to keep in touch
+affidabile | reliable
+geloso | jealous
+sposarsi | to get married
+# Chiacchierare senza pause
+a proposito | by the way
+insomma, più o meno | sort of
+dipende | it depends
+hai ragione | you're right
+ti capisco | I know what you mean
+che peccato! | what a shame!
+dici sul serio? | are you serious?
+non importa | it doesn't matter
+Che cosa intendi? | What do you mean?
+fammi pensare | let me think
+come stavo dicendo | as I was saying
+tocca a te | it's your turn
+# Salute e benessere
+dimagrire | to lose weight
+ingrassare | to put on weight
+smettere di fumare | to quit smoking
+fare ginnastica | to exercise
+sano | healthy
+dolore | pain
+ferita | injury
+gonfio | swollen
+mi gira la testa | I feel dizzy
+guarire | to recover
+sonno | sleep
+ginocchio | knee
+# Imprevisti in viaggio
+perdere il treno | to miss the train
+coincidenza | connection
+ritardo | delay
+sciopero | strike
+perdersi | to get lost
+incidente | accident
+traffico | traffic
+noleggiare un'auto | to hire a car
+benzina | petrol
+indicazioni stradali | directions
+passaggio (in auto) | a lift
+fare le valigie | to pack
+# Film, libri e notizie
+trama | plot
+attore / attrice | actor
+romanzo | novel
+personaggio | character
+finale | ending
+puntata | episode
+sottotitoli | subtitles
+notizie | news
+giornale | newspaper
+commovente | moving
+noioso | boring
+spaventoso | scary
+# Ricordi e cambiamenti
+infanzia | childhood
+crescere (persona) | to grow up
+ricordo | memory
+abitudine | habit
+sogno | dream
+cambiare idea | to change my mind
+diventare | to become
+succedere | to happen
+rendersi conto | to realise
+rimpiangere | to regret
+sperare | to hope
+avevo l'abitudine di | I used to
 # Riunioni
 ordine del giorno | agenda
 verbale | minutes
@@ -392,8 +831,25 @@ appena | as soon as
 per quanto riguarda | as for
 `,
 sentences: `
+Ci conosciamo da vent'anni. | We've known each other for twenty years.
+Che cosa ti è successo? | What happened to you?
+Ho cambiato idea. | I've changed my mind.
+Dipende dal tempo. | It depends on the weather.
+Fammi sapere se hai bisogno di aiuto. | Let me know if you need help.
+Mi manca la mia famiglia. | I miss my family.
+Ti dispiace se apro la finestra? | Do you mind if I open the window?
+Non dovevi portare niente! | You didn't have to bring anything!
+Preferirei restare a casa stasera. | I'd rather stay at home tonight.
+Ci siamo persi tornando in albergo. | We got lost on the way back to the hotel.
+Questo è il libro di cui ti ho parlato. | This is the book I told you about.
+Teniamoci in contatto! | Let's keep in touch!
+Hai ragione, non ci avevo pensato. | You're right, I hadn't thought of that.
+Sto cercando di mangiare meglio. | I'm trying to eat better.
+Se domani piove, restiamo a casa. | If it rains tomorrow, we'll stay at home.
+Ho perso il treno per due minuti. | I missed the train by two minutes.
+Non volevo offenderti. | I didn't mean to offend you.
+Mi puoi dare un passaggio? | Can you give me a lift?
 Lavoro in questo settore da dieci anni. | I've been working in this field for ten years.
-Quali sono i suoi punti di forza? | What are your strengths?
 Non vedo l'ora di incontrarla. | I'm looking forward to meeting you.
 Potremmo rimandare la riunione a giovedì? | Could we postpone the meeting until Thursday?
 Vorrei aprire un conto corrente. | I'd like to open a current account.
@@ -409,15 +865,14 @@ Vado d'accordo con i miei colleghi. | I get on well with my colleagues.
 Quando ero giovane giocavo a calcio. | When I was young, I used to play football.
 `,
 texts: `
-# Il colloquio
-Allora, mi parli un po' di lei. | So, tell me a little about yourself.
-Lavoro nella logistica da quindici anni. | I've been working in logistics for fifteen years.
-Attualmente sono responsabile di un gruppo di otto persone. | I'm currently responsible for a team of eight people.
-Perché vuole cambiare lavoro? | Why do you want to change jobs?
-Mi piace la mia azienda, ma cerco una nuova sfida. | I like my company, but I'm looking for a new challenge.
-E qual è il suo punto debole? | And what is your weakness?
-In passato avevo paura di parlare inglese in pubblico. | In the past, I was afraid of speaking English in public.
-Adesso faccio pratica ogni giorno e mi sento molto più sicuro. | Now I practise every day and I feel much more confident.
+# Vecchi amici
+La settimana scorsa ho incontrato per caso un vecchio amico. | Last week I ran into an old friend.
+Non ci vedevamo da quasi trent'anni. | We hadn't seen each other for almost thirty years.
+All'inizio non l'ho riconosciuto, perché adesso ha la barba. | At first I didn't recognise him, because he has a beard now.
+Siamo andati a prendere un caffè e abbiamo parlato per tre ore. | We went for a coffee and talked for three hours.
+Mi ha raccontato del suo divorzio e della sua nuova vita in campagna. | He told me about his divorce and his new life in the countryside.
+Abbiamo riso delle cose stupide che facevamo da ragazzi. | We laughed about the silly things we used to do as kids.
+Quando ci siamo salutati, abbiamo promesso di restare in contatto. | When we said goodbye, we promised to keep in touch.
 # Ricominciare a studiare a cinquant'anni
 Quando Roberto ha compiuto cinquant'anni, ha deciso di imparare l'inglese. | When Roberto turned fifty, he decided to learn English.
 A scuola aveva studiato francese e non ricordava quasi niente. | At school he had studied French, and he remembered almost nothing.
@@ -438,6 +893,71 @@ Dovrebbe arrivare entro cinque giorni lavorativi. | It should arrive within five
 `},
 B2: {
 words: `
+# Conversazione naturale
+a dire il vero | to be honest
+per quanto ne so | as far as I know
+decidi tu | it's up to you
+non ha senso | it doesn't make sense
+non è questo il punto | that's not the point
+sia come sia | be that as it may
+non me ne parlare! | tell me about it!
+mi hai tolto le parole di bocca | you took the words out of my mouth
+per farla breve | to cut a long story short
+se fossi in te | if I were you
+non c'è fretta | there's no rush
+lascia perdere | never mind
+# Carattere e comportamento
+testardo | stubborn
+generoso | generous
+egoista | selfish
+alla mano | easy-going
+permaloso | touchy
+di mente aperta | open-minded
+sicuro di sé | self-confident
+riconoscente | grateful
+impiccione | nosy
+spiritoso | witty
+prepotente | bossy
+premuroso | thoughtful
+# Phrasal verbs della vita vera
+sopportare | to put up with
+ammirare (qualcuno) | to look up to
+deludere | to let down
+litigare e non parlarsi più | to fall out with
+lasciarsi | to break up
+calmarsi | to calm down
+inventarsi (una scusa) | to make up an excuse
+saltare fuori | to turn up
+cavarsela | to get by
+superare (un dolore) | to get over
+rimuginare | to dwell on
+raccontarsi le novità | to catch up
+# Emozioni intense
+esausto | exhausted
+furioso | furious
+felicissimo | thrilled
+sconvolto | shocked
+commosso | touched
+frustrato | frustrated
+sopraffatto | overwhelmed
+che ha nostalgia di casa | homesick
+ansioso | anxious
+colpevole | guilty
+speranzoso | hopeful
+invidioso | envious
+# Verbi precisi
+ammettere | to admit
+negare | to deny
+evitare | to avoid
+incoraggiare | to encourage
+avvertire (di un pericolo) | to warn
+permettere | to allow
+vietare | to forbid
+esitare | to hesitate
+esagerare | to exaggerate
+dare la colpa | to blame
+adattarsi | to adapt
+affrontare | to face
 # Negoziare
 trattativa | negotiation
 raggiungere un accordo | to reach an agreement
@@ -531,6 +1051,20 @@ purché / finché | as long as
 altrimenti | otherwise
 `,
 sentences: `
+Se fossi in te, lo chiamerei subito. | If I were you, I'd call him right away.
+A dire il vero, il finale non mi è piaciuto. | To be honest, I didn't like the ending.
+Avrei dovuto ascoltare il tuo consiglio. | I should have listened to your advice.
+Per farla breve, abbiamo perso l'aereo. | To cut a long story short, we missed our flight.
+Vorrei che ci vedessimo più spesso. | I wish we saw each other more often.
+Non sopporto più questo rumore. | I can't put up with this noise any longer.
+Dobbiamo vederci e raccontarci tutto. | We must meet up and catch up properly.
+Si comporta come se niente fosse. | He acts as if nothing had happened.
+Dev'esserci un errore. | There must be some mistake.
+Non è che non mi interessi, è che sono esausto. / Non è che non mi interessi, è che sono esausta. | It's not that I don't care, I'm just exhausted.
+Qualunque cosa succeda, puoi contare su di me. | Whatever happens, you can count on me.
+Ci ho messo anni a superarlo. | It took me years to get over it.
+Non mi sarei mai aspettato una cosa del genere. / Non mi sarei mai aspettata una cosa del genere. | I would never have expected something like that.
+Il libro è molto meglio del film. | The book is much better than the film.
 Se l'avessi saputo prima, avrei agito diversamente. | If I had known earlier, I would have acted differently.
 Dobbiamo tenere conto dei costi. | We need to take the costs into account.
 Vorrei sollevare una questione, se posso. | I'd like to raise an issue, if I may.
